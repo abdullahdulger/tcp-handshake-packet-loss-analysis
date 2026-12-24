@@ -1,0 +1,25 @@
+{
+  "tarih_utc": "2026-12-09T20:06:29.350584+00:00",
+  "isletim_sistemi": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "kernel": "6.18.58.1-microsoft-standard-WSL2",
+  "python_surum": "3.14.4",
+  "iproute2_tc_surum": "tc utility, iproute2-6.19.0, libbpf 1.6.3",
+  "tshark_surum": "TShark (Wireshark) 4.6.4.",
+  "timeout_sec": 3.0,
+  "random_seed": 42,
+  "host": "127.0.0.1",
+  "port": 5001,
+  "senaryo_calisma_sirasi": [
+    "synack_kayip_1",
+    "syn_kayip_1",
+    "synack_kontrol",
+    "synack_kayip_5",
+    "syn_kayip_10",
+    "syn_kayip_25",
+    "synack_kayip_10",
+    "syn_kayip_5",
+    "normal",
+    "syn_kontrol",
+    "synack_kayip_25"
+  ]
+}

@@ -1,0 +1,100 @@
+=== synack_kayip_1 (yon=synack, gecikme=40ms, kayip=%1) ===
+filter parent 1: protocol ip pref 3 flower chain 0 
+filter parent 1: protocol ip pref 3 flower chain 0 handle 0x1 classid 1:3 
+  eth_type ipv4
+  ip_proto tcp
+  src_ip 127.0.0.1
+  src_port 5001
+  tcp_flags 0x12/12
+  not_in_hw
+
+=== syn_kayip_1 (yon=syn, gecikme=40ms, kayip=%1) ===
+filter parent 1: protocol ip pref 3 flower chain 0 
+filter parent 1: protocol ip pref 3 flower chain 0 handle 0x1 classid 1:3 
+  eth_type ipv4
+  ip_proto tcp
+  dst_ip 127.0.0.1
+  dst_port 5001
+  tcp_flags 0x2/12
+  not_in_hw
+
+=== synack_kontrol (yon=synack, gecikme=40ms, kayip=%0) ===
+filter parent 1: protocol ip pref 3 flower chain 0 
+filter parent 1: protocol ip pref 3 flower chain 0 handle 0x1 classid 1:3 
+  eth_type ipv4
+  ip_proto tcp
+  src_ip 127.0.0.1
+  src_port 5001
+  tcp_flags 0x12/12
+  not_in_hw
+
+=== synack_kayip_5 (yon=synack, gecikme=40ms, kayip=%5) ===
+filter parent 1: protocol ip pref 3 flower chain 0 
+filter parent 1: protocol ip pref 3 flower chain 0 handle 0x1 classid 1:3 
+  eth_type ipv4
+  ip_proto tcp
+  src_ip 127.0.0.1
+  src_port 5001
+  tcp_flags 0x12/12
+  not_in_hw
+
+=== syn_kayip_10 (yon=syn, gecikme=40ms, kayip=%10) ===
+filter parent 1: protocol ip pref 3 flower chain 0 
+filter parent 1: protocol ip pref 3 flower chain 0 handle 0x1 classid 1:3 
+  eth_type ipv4
+  ip_proto tcp
+  dst_ip 127.0.0.1
+  dst_port 5001
+  tcp_flags 0x2/12
+  not_in_hw
+
+=== syn_kayip_25 (yon=syn, gecikme=40ms, kayip=%25) ===
+filter parent 1: protocol ip pref 3 flower chain 0 
+filter parent 1: protocol ip pref 3 flower chain 0 handle 0x1 classid 1:3 
+  eth_type ipv4
+  ip_proto tcp
+  dst_ip 127.0.0.1
+  dst_port 5001
+  tcp_flags 0x2/12
+  not_in_hw
+
+=== synack_kayip_10 (yon=synack, gecikme=40ms, kayip=%10) ===
+filter parent 1: protocol ip pref 3 flower chain 0 
+filter parent 1: protocol ip pref 3 flower chain 0 handle 0x1 classid 1:3 
+  eth_type ipv4
+  ip_proto tcp
+  src_ip 127.0.0.1
+  src_port 5001
+  tcp_flags 0x12/12
+  not_in_hw
+
+=== syn_kayip_5 (yon=syn, gecikme=40ms, kayip=%5) ===
+filter parent 1: protocol ip pref 3 flower chain 0 
+filter parent 1: protocol ip pref 3 flower chain 0 handle 0x1 classid 1:3 
+  eth_type ipv4
+  ip_proto tcp
+  dst_ip 127.0.0.1
+  dst_port 5001
+  tcp_flags 0x2/12
+  not_in_hw
+
+=== syn_kontrol (yon=syn, gecikme=40ms, kayip=%0) ===
+filter parent 1: protocol ip pref 3 flower chain 0 
+filter parent 1: protocol ip pref 3 flower chain 0 handle 0x1 classid 1:3 
+  eth_type ipv4
+  ip_proto tcp
+  dst_ip 127.0.0.1
+  dst_port 5001
+  tcp_flags 0x2/12
+  not_in_hw
+
+=== synack_kayip_25 (yon=synack, gecikme=40ms, kayip=%25) ===
+filter parent 1: protocol ip pref 3 flower chain 0 
+filter parent 1: protocol ip pref 3 flower chain 0 handle 0x1 classid 1:3 
+  eth_type ipv4
+  ip_proto tcp
+  src_ip 127.0.0.1
+  src_port 5001
+  tcp_flags 0x12/12
+  not_in_hw
+
