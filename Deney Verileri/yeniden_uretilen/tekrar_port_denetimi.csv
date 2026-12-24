@@ -1,0 +1,5 @@
+senaryo,deneme_id,deneme_no,yerel_port,durum,client_isn,first_syn_epoch,window_end_epoch,synack_count,server_isn,final_ack_count,connect_ms,observed_handshake_ms,method
+synack_kayip_5,synack_kayip_5_047,47,43464,basarili,2797087974,1796846813.649679899,1796846813.701550722,1,2705007402,2,40.365700000,40.205001831,ordered_port_and_pcap_isn
+synack_kayip_5,synack_kayip_5_049,49,43490,basarili,1487739317,1796846813.753062725,1796846813.804025412,1,701002592,2,40.403600000,40.232896805,ordered_port_and_pcap_isn
+synack_kayip_5,synack_kayip_5_061,61,43464,basarili,2824093092,1796846815.377999544,1796846815.428947210,1,2705072943,2,40.405300000,40.309190750,ordered_port_and_pcap_isn
+synack_kayip_5,synack_kayip_5_064,64,43490,basarili,1487804863,1796846815.530719757,1796846815.582043648,1,701068133,2,40.374900000,40.230989456,ordered_port_and_pcap_isn

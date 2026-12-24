@@ -1,0 +1,2 @@
+OR,p,OR_lo,OR_hi,RD,RD_lo,RD_hi,SYN_timeout,SYN_n,SYNACK_timeout,SYNACK_n,OR_method,OR_CI_method,RD_CI_method,confidence_level
+5.2105263157894735,0.2116478526957317,0.5641517665869812,248.88119145954323,0.04,-0.012808937184152915,0.10229683479263399,5,100,1,100,sample cross-product,conditional exact,Newcombe-Wilson,0.95

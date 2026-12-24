@@ -1,0 +1,12 @@
+senaryo,toplam,basarili,timeout,hedef_kayip_yuzde,hedef_gecikme_ms,timeout_yuzde,gerceklesen_kayip_yuzde
+normal,100,100,0,0,0,0.0,
+syn_kayip_1,100,100,0,1,40,0.0,
+syn_kayip_10,100,100,0,10,40,0.0,
+syn_kayip_25,100,95,5,25,40,5.0,
+syn_kayip_5,100,100,0,5,40,0.0,
+syn_kontrol,100,100,0,0,40,0.0,
+synack_kayip_1,100,100,0,1,40,0.0,
+synack_kayip_10,100,100,0,10,40,0.0,
+synack_kayip_25,100,99,1,25,40,1.0,
+synack_kayip_5,100,100,0,5,40,0.0,
+synack_kontrol,100,100,0,0,40,0.0,

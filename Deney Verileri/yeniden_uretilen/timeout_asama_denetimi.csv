@@ -1,0 +1,7 @@
+senaryo,deneme_id,deneme_no,yon,hedef_gecikme_ms,hedef_kayip_yuzde,yerel_port,connect_ms,app_exchange_ms,timeout_sec,durum,hata_turu,pcap_dosya,asama_cikarimi
+syn_kayip_25,syn_kayip_25_033,33,syn,40,25,60872,,,3.0,timeout,TimeoutError,pcap_kayitlari/syn_kayip_25.pcapng,connect tamamlanmadan timeout (betik akışına göre)
+syn_kayip_25,syn_kayip_25_039,39,syn,40,25,49946,,,3.0,timeout,TimeoutError,pcap_kayitlari/syn_kayip_25.pcapng,connect tamamlanmadan timeout (betik akışına göre)
+syn_kayip_25,syn_kayip_25_064,64,syn,40,25,56454,,,3.0,timeout,TimeoutError,pcap_kayitlari/syn_kayip_25.pcapng,connect tamamlanmadan timeout (betik akışına göre)
+syn_kayip_25,syn_kayip_25_079,79,syn,40,25,38796,,,3.0,timeout,TimeoutError,pcap_kayitlari/syn_kayip_25.pcapng,connect tamamlanmadan timeout (betik akışına göre)
+syn_kayip_25,syn_kayip_25_097,97,syn,40,25,54772,,,3.0,timeout,TimeoutError,pcap_kayitlari/syn_kayip_25.pcapng,connect tamamlanmadan timeout (betik akışına göre)
+synack_kayip_25,synack_kayip_25_043,43,synack,40,25,43262,,,3.0,timeout,TimeoutError,pcap_kayitlari/synack_kayip_25.pcapng,connect tamamlanmadan timeout (betik akışına göre)
